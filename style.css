@@ -1,0 +1,17 @@
+h1{
+    color: blueviolet;
+}
+h2{
+    color: brown;
+}
+ol{
+    color: cyan;
+    padding-left: 40px;
+    margin-right: 50px;
+}
+body{
+    background-image: url(./image/star2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
